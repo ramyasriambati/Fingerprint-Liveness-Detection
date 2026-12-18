@@ -1,0 +1,8 @@
+# Dependency inventory; not a tested environment
+keras==2.3.1
+tensorflow
+numpy
+opencv-python
+matplotlib
+scikit-learn
+h5py

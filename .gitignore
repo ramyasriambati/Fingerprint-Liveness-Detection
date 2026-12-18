@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+dataset/
+testing/
+testImages/
+model/
+*.h5
+*.npy
+*.pckl
